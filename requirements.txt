@@ -1,0 +1,7 @@
+# 运行必需（已验证：PySide6 6.12.0 / Pillow 13.0.0 / cryptography 50.0.2）
+PySide6>=6.6
+Pillow>=10.0
+cryptography>=41.0
+
+# 仅打包 exe 时需要（已验证：PyInstaller 6.22.3）
+PyInstaller>=6.0

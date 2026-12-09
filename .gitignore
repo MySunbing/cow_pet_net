@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 构建产物与缓存（build.py 生成，含本机绝对路径）
+dist/
+build/
+_build/
+_pack_assets/
+*.spec
+*.exe
+*.zip
+*.rar
+*.log
+
+# 本地素材源 / 备份 / 第三方参考代码 / 截图
+_incoming/
+_backup/
+_demo_src/
+shots_*/
+shots/
+
+# 运行时数据（实际写在 %APPDATA%\GrassCowPet\）
+config.json
+petstate.json
+info.txt
+error.log
+
+# 系统
+.DS_Store
+Thumbs.db
